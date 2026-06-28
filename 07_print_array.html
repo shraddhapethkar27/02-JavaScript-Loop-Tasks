@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Print Array Elements</title>
+  </head>
+  <body>
+    <h1>Print Array Elements</h1>
+
+    <h2 id="output"></h2>
+
+    <script>
+      let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+      let result = "";
+
+      for (let i = 0; i < fruits.length; i++) {
+        result += fruits[i] + "<br>";
+      }
+
+      document.getElementById("output").innerHTML = result;
+    </script>
+  </body>
+</html>

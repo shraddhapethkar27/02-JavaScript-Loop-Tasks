@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Even Numbers</title>
+  </head>
+  <body>
+    <h1>Even Numbers from 1 to 20</h1>
+
+    <h2 id="output"></h2>
+
+    <script>
+      let result = "";
+
+      for (let i = 1; i <= 20; i++) {
+        if (i % 2 == 0) {
+          result += i + "<br>";
+        }
+      }
+
+      document.getElementById("output").innerHTML = result;
+    </script>
+  </body>
+</html>
